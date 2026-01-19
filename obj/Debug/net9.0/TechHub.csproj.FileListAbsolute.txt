@@ -1,0 +1,14 @@
+C:\Users\user\OneDrive\Desktop\TechHub\bin\Debug\net9.0\TechHub.exe
+C:\Users\user\OneDrive\Desktop\TechHub\bin\Debug\net9.0\TechHub.deps.json
+C:\Users\user\OneDrive\Desktop\TechHub\bin\Debug\net9.0\TechHub.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\TechHub\bin\Debug\net9.0\TechHub.dll
+C:\Users\user\OneDrive\Desktop\TechHub\bin\Debug\net9.0\TechHub.pdb
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.dll
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\refint\TechHub.dll
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.pdb
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\TechHub.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\TechHub\obj\Debug\net9.0\ref\TechHub.dll
